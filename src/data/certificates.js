@@ -1,0 +1,32 @@
+export const certificates = [
+  {
+    id: 'mongodb-infosys',
+    title: 'MongoDB Certificate',
+    issuer: 'Infosys',
+    issueDate: '',
+    description: 'MongoDB certificate issued by Infosys.',
+    fileUrl: '/certificates/mongodb-certificate.pdf',
+    verificationUrl: '',
+    fileAvailable: true,
+  },
+  {
+    id: 'nodejs-infosys',
+    title: 'Node.js Certificate',
+    issuer: 'Infosys',
+    issueDate: '',
+    description: 'Node.js certificate issued by Infosys.',
+    fileUrl: '/certificates/nodejs-certificate.pdf',
+    verificationUrl: '',
+    fileAvailable: true,
+  },
+  {
+    id: 'other-certificates',
+    title: 'Other Certificates',
+    issuer: 'Add Later',
+    issueDate: '',
+    description: 'Add other verified certificates here when their original files are available.',
+    fileUrl: '',
+    verificationUrl: '',
+    fileAvailable: false,
+  },
+]

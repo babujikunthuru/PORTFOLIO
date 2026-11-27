@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430">
+  <rect width="760" height="430" fill="#101B1D"/>
+  <path d="M0 348h760" stroke="#B5D9A7" stroke-opacity=".25"/>
+  <circle cx="608" cy="106" r="82" fill="#E68A45" opacity=".9"/>
+  <text x="62" y="74" fill="#B5D9A7" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4">ROYAL ENFIELD</text>
+  <text x="60" y="164" fill="#F5F3ED" font-family="Georgia, serif" font-size="70" font-weight="700">HUNTER</text>
+  <text x="66" y="211" fill="#B5D9A7" font-family="Arial, sans-serif" font-size="25" letter-spacing="10">350</text>
+  <text x="66" y="249" fill="#B0BDB5" font-family="Arial, sans-serif" font-size="13">A closer look at the details.</text>
+  <path d="M85 348h590" stroke="#F5F3ED" stroke-opacity=".12"/>
+  <circle cx="228" cy="320" r="39" fill="none" stroke="#F5F3ED" stroke-width="7"/>
+  <circle cx="543" cy="320" r="39" fill="none" stroke="#F5F3ED" stroke-width="7"/>
+  <circle cx="228" cy="320" r="7" fill="#E68A45"/>
+  <circle cx="543" cy="320" r="7" fill="#E68A45"/>
+  <path d="m228 320 79-74 78 74H228l68-99h78l60 99m-60-99 31-23h47m-17 22 40 14" fill="none" stroke="#B5D9A7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M293 221h60l25 24" fill="none" stroke="#E68A45" stroke-width="10" stroke-linecap="round"/>
+</svg>

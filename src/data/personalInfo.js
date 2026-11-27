@@ -1,0 +1,32 @@
+export const personalInfo = {
+  name: 'Kunthuru Babuji',
+  username: '@Babujikunthuru',
+  title: 'Aspiring Software Developer | AI Enthusiast | Biotechnology Graduate',
+  email: 'Babujikunthuru12369@gmail.com',
+  location: 'Chintapalli, Andhra Pradesh, India',
+  availability: 'Open to Internships and Full-Time Opportunities',
+  profileImage: '/images/kunthuru-babuji-profile.png',
+  about: 'I am a Biotechnology graduate currently developing my skills in software development and artificial intelligence. I enjoy learning new technologies, solving problems and building practical applications that address real-world challenges.',
+  languages: ['English', 'Telugu', 'Hindi'],
+  education: {
+    degree: 'B.Sc Biotechnology',
+    college: 'Dr. V.S. Krishna Government Degree & PG College',
+    city: 'Visakhapatnam',
+    university: 'Andhra University',
+    cgpa: '7.68',
+    period: 'June 2021 – July 2023',
+  },
+  fellowship: {
+    name: 'AAROHAN AI FELLOWSHIP 2026',
+    year: '2026',
+    location: 'Chintapalli, Andhra Pradesh',
+    description: 'Currently participating in a technical learning journey focused on software development, artificial intelligence, practical projects and problem-solving.',
+  },
+  profiles: {
+    github: 'https://github.com/babujikunthuru',
+    linkedin: 'http://www.linkedin.com/in/babuji-kunthuru-4ba52b435',
+    careerEzi: 'https://www.careerezi.com/u/babujikunthuru',
+  },
+  resumeUrl: '',
+  resumePath: '/resume/Babuji-Resume.pdf',
+}

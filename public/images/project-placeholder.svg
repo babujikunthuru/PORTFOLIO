@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#E9EFE7"/>
+  <rect x="80" y="80" width="740" height="400" rx="24" fill="#F5F3ED" stroke="#1E6B50" stroke-width="3" stroke-dasharray="12 12"/>
+  <circle cx="450" cy="245" r="70" fill="#101B1D"/>
+  <text x="450" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#B5D9A7">KB</text>
+  <text x="450" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#182321">Project Thumbnail</text>
+</svg>
